@@ -1,0 +1,11 @@
+{
+  "bank": [
+    {
+      "name": "bency",
+      "accno": 7654563,
+      "bal": 10500,
+      "branchName": "poovar",
+      "id": "45a8"
+    }
+  ]
+}
